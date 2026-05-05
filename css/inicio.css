@@ -1,0 +1,60 @@
+html, body {
+    height: 100%;
+}
+
+body {
+    background-image: url('/img/fundo.png');
+    background-size: cover;      /* faz a imagem cobrir tudo */
+    background-position: center; /* centraliza */
+    background-repeat: no-repeat;/* evita repetir */
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    font-size: 50;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 60px;
+
+}
+
+
+.card {
+    background: rgba(255, 255, 255, 0.51); /* fundo branco semi-transparente */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 300px;
+    height: 250px;
+}
+
+
+
+
+img{
+    height: 150px;
+    width: 150px;
+}
+
+container{
+    display: flex;
+     align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 60px;
+}
+main{
+        display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+    text-align: center;
+}

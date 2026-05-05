@@ -1,0 +1,113 @@
+html, body {
+    height: 100%;
+}
+
+body {
+    background-image: url('/img/fundo.png');
+    background-size: cover;      /* faz a imagem cobrir tudo */
+    background-position: center; /* centraliza */
+    background-repeat: no-repeat;/* evita repetir */
+    
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    text-align: center;
+}
+
+container {
+    background: rgba(255, 255, 255, 0.8); /* fundo branco semi-transparente */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+}
+
+label {
+    font-size: 1.2em;
+    color: #333;
+}
+input {
+    width: 100%;
+    max-width: 300px;
+    padding: 12px 16px;
+    
+    border: 2px solid #e5d3b3; /* bege suave */
+    border-radius: 12px;
+    
+    background-color: #fdf8f2; /* bem clarinho */
+    color: #333;
+    font-size: 14px;
+
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* placeholder mais suave */
+input::placeholder {
+    color: #b8a58a;
+}
+
+/* quando passa o mouse */
+input:hover {
+    border-color: #d6b98c;
+}
+
+/* quando clica (focus) */
+input:focus {
+    border-color: #c9a46d;
+    background-color: #fffaf3;
+    box-shadow: 0 0 0 3px rgba(201, 164, 109, 0.2);
+    transform: scale(1.02);
+}
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(135deg, #e6c79c, #d6b98c);
+    color: #5a4632;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* hover */
+button:hover {
+    background: linear-gradient(135deg, #d6b98c, #c9a46d);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+/* quando clica */
+button:active {
+    transform: scale(0.96);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* foco (teclado/tab) */
+button:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(201, 164, 109, 0.3);
+}
+
+.login {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}

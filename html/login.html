@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>inicio</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body >
+    <main>
+        <img src="/img/logo.png" alt="logo" style="width: 250px; height: auto;">
+        <h1>Bem-vindo ao nosso site!</h1>
+
+        <container class="login">
+            <h2>Faça login para acessar sua conta</h2>
+            
+            <label for="username">Usuário:</label>
+            <input type="text" id="user" name="username" placeholder="Usuário(admin)" required>
+            <br>
+            <label for="password">Senha:</label>
+            <input type="password" id="pass" name="password" placeholder="Senha(123)" required>
+            <br>
+            <button onclick="fazerLogin()" type="submit" >Entrar</button>
+        
+        </container>
+    </main>
+    <script src="/js/script.js"></script>
+</body>
+</html>

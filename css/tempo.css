@@ -1,0 +1,95 @@
+body {
+    background-image: url('/img/fundo.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 900px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.573);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+header h1 {
+    color: #2c3e50;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.grid-guia {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card-guia {
+    background: #E5D3B3; /* Cor bege que você gosta */
+    padding: 30px;
+    border-radius: 15px;
+    border-bottom: 8px solid;
+    transition: transform 0.3s;
+}
+
+.card-guia:hover {
+    transform: translateY(-10px);
+}
+
+.card-guia.folhosos { border-color: #2ecc71; }
+.card-guia.temperos { border-color: #27ae60; }
+.card-guia.raizes { border-color: #d35400; }
+
+.icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.tempo {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #2c3e50;
+    margin: 10px 0;
+}
+
+.barra {
+    background: rgba(255,255,255,0.5);
+    height: 10px;
+    border-radius: 5px;
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+.progresso {
+    height: 100%;
+    background: #43b52c;
+}
+
+.btn-voltar {
+    display: inline-block;
+    margin-top: 40px;
+    text-decoration: none;
+    background: #2c3e50;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.btn-voltar:hover {
+    background: #43b52c;
+}

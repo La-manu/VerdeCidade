@@ -1,0 +1,155 @@
+html, body {
+    height: 100%;
+}
+
+body {
+    background-image: url('/img/fundo.png');
+    background-size: cover;      /* faz a imagem cobrir tudo */
+    background-position: center; /* centraliza */
+    background-repeat: no-repeat;/* evita repetir */
+    
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    text-align: center;
+}
+
+container {
+    background: rgba(255, 255, 255, 0.8); /* fundo branco semi-transparente */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+}
+
+/* Grid de Cards */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    padding-top: 10px;
+}
+
+/* Estilo do Card Individual */
+.card {
+    background:#E5D3B3;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+    border-top: 6px solid #43b52c; /* Barrinha verde no topo */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Cabeçalho do Card (Nome e Tag) */
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+
+.card-header h3 {
+    margin: 0;
+    font-size: 1.3rem;
+    color: #2c3e50;
+    text-transform: capitalize;
+}
+
+/* Tag de Tipo (Folhosos, Raízes, etc) */
+.tag {
+    background: #e1f5fe;
+    color: #0288d1;
+    font-size: 0.7rem;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 20px;
+    text-transform: uppercase;
+}
+
+/* Corpo do Card (Informações) */
+.card-body p {
+    margin: 8px 0;
+    color: #555;
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px dashed #eee;
+    padding-bottom: 4px;
+}
+
+.card-body p strong {
+    color: #333;
+}
+
+/* Botão de Excluir */
+.btn-excluir {
+    margin-top: 20px;
+    background-color: #fff;
+    color: #e74c3c;
+    border: 1px solid #e74c3c;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-excluir:hover {
+    background-color: #e74c3c;
+    color: white;
+}
+
+/* Mensagem de Vazio */
+#mensagem-vazia {
+    font-style: italic;
+    font-size: 1.1rem;
+}
+
+
+/* A div "plantios" que envolve a grade de cards */
+.plantios {
+    background: rgba(255, 255, 255, 0.8); /* fundo branco semi-transparente */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    min-height: 400px;         /* Altura mínima para não ficar achatado vazio */
+    margin-top: 20px;
+    border: 1px solid #e0e0e0; /* Contorno bem fino */
+}
+
+/* Ajuste na grid para que ela use todo o espaço do novo painel */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* Animação de piscar */
+/* Definição da animação */
+@keyframes alerta {
+    0% { background-color: #E5D3B3; border-color: #43b52c; }
+    50% { background-color: #ff4d4d; border-color: #ff0000; box-shadow: 0 0 15px #ff0000; }
+    100% { background-color: #E5D3B3; border-color: #43b52c; }
+}
+
+/* Força a animação no card */
+.card-pronto {
+    animation: alerta 1s infinite !important;
+    border: 3px solid #ff0000 !important;
+}

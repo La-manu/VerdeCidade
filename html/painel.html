@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Controle - Meu Plantio</title>
+    <!-- Link para o CSS que acabamos de estilizar -->
+    <link rel="stylesheet" href="/css/painel.css">
+    <style>
+        /* Estilo rápido apenas para o corpo se não houver no seu CSS */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px;">
+            <h1>Dashboard de Plantio</h1>
+            <!-- Botão de ação principal -->
+            <a href="cadastro.html" style="text-decoration: none;">
+                <button style="background: #d7b887; color: white; border: none; padding: 12px 20px; border-radius: 200px; cursor: pointer; font-weight: bold;">
+                    ➕
+                </button>
+            </a>
+        </header>
+
+        <!-- Filtros rápidos (Opcional, mas ajuda no visual) -->
+        <div style="margin-bottom: 20px; color: #666;">
+            <span>Visualizando: <strong>Todos os plantios</strong></span>
+        </div>
+
+        <!-- Onde a mágica acontece: o JavaScript vai injetar os cards aqui -->
+        <div class="plantios">
+            <div id="lista-plantios" class="cards-grid">
+                <!-- Caso não tenha nada cadastrado, uma mensagem amigável aparece -->
+                <p id="mensagem-vazia" style="grid-column: 1/-1; text-align: center; color: #999; margin-top: 50px;">
+                    Nenhum plantio encontrado. Clique em "Cadastrar Novo" para começar!
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Importante: o script.js deve estar no final para carregar após o HTML -->
+    <script src="/js/script.js"></script>
+    <script>
+        // Sempre que a página carregar, chama a função de renderizar
+        window.onload = exibirNoPainel;
+    </script>
+
+</body>
+</html>

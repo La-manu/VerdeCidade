@@ -1,0 +1,106 @@
+/* Configurações Gerais */
+html, body {
+    height: 100%;
+}
+
+body {
+    background-image: url('/img/fundo.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Mantém o fundo parado ao rolar */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Container de Cadastro */
+#tela-cadastro {
+    width: 100%;
+    max-width: 450px;
+    padding: 20px;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.95); /* Branco quase sólido para ler bem */
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+h2 {
+    color: #2c3e50;
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+    border-bottom: 3px solid #c9a46d;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* Estilização do Formulário */
+.caixa form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Espaço entre os campos */
+}
+
+/* Campos de Input e Select */
+input, select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #eee;
+    border-radius: 10px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+    box-sizing: border-box; /* Garante que o padding não aumente o tamanho */
+}
+
+input:focus, select:focus {
+    border-color: #c9a46d; /* Fica verde ao clicar */
+}
+
+/* Rótulos implícitos para os campos de data */
+input[type="date"]::before {
+    content: attr(placeholder);
+    width: 100%;
+    color: #999;
+}
+
+/* Botão Cadastrar */
+button {
+    background-color: #c9a46d;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #c9a46d;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Estilo para links de navegação (opcional) */
+.link-voltar {
+    margin-top: 20px;
+    display: block;
+    color: #666;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.link-voltar:hover {
+    text-decoration: underline;
+}
